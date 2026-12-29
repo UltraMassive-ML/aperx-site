@@ -293,6 +293,30 @@ section.famp{margin:72px calc(-1*var(--pad)) 0}.colophon{display:grid;grid-templ
 
 .rac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--um-ink);background:#fff}.rac-a{min-width:0;padding:18px 22px 20px;border-bottom:1px solid var(--um-line)}.rac-a:nth-child(odd){border-right:1px solid var(--um-line)}.rac-a:nth-last-child(-n+2){border-bottom:0}.rac-a h3{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--um-ink);font:700 17px/1.3 var(--um-serif);color:var(--um-ink);letter-spacing:0}.rac-a h3 i{font:500 11.5px/1 var(--um-mono);font-style:normal;color:var(--um-cobalt)}.rac-a p{margin:0;max-width:68ch;font:400 15px/1.6 var(--um-sans);color:var(--um-prose)}.rac-st{display:grid;gap:6px;margin:12px 0 0;padding:0;list-style:none;font:400 14px/1.5 var(--um-sans);color:var(--um-prose)}.rac-s{display:inline-block;min-width:78px;margin-right:6px;padding:1px 6px;border:1px solid currentColor;font:600 10.5px/1.5 var(--um-mono);letter-spacing:.04em;text-transform:uppercase;text-align:center}.rac-s.in{color:var(--um-cobalt)}.rac-s.pr{color:var(--um-amber)}.rac-s.rd{color:var(--um-prose)}.rac-n{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:14px 0 0;font:400 13.5px/1.55 var(--um-sans);color:var(--um-prose)}
 @media(max-width:899px){.rac{grid-template-columns:minmax(0,1fr)}.rac-a:nth-child(odd){border-right:0}.rac-a:nth-last-child(2){border-bottom:1px solid var(--um-line)}}
+
+.rp{border:1px solid var(--um-ink);background:#fff;color:var(--um-prose);min-width:0;scroll-margin-top:calc(var(--hdrH,54px) + 16px)}
+.rp-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 36px;padding:20px 24px 18px;border-bottom:1px solid var(--um-line)}.rp-head>div{flex:1 1 420px;min-width:0;max-width:74ch}
+.rp-head h3{margin:0;padding:0;border:0;background:none;display:block;font:700 26px/1.2 var(--um-serif);letter-spacing:-.015em;color:var(--um-ink);text-wrap:balance}.rp-head p{margin-top:8px;font-size:15px;line-height:1.6}
+.rp code{font:500 .92em var(--um-mono);color:var(--um-ink)}
+.rp-status{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:5px 0 0;padding:0}.rp-status li{padding:2px 8px;border:1px solid currentColor;font:600 11.5px/1.6 var(--um-sans);color:var(--um-prose);white-space:nowrap}.rp-status li:first-child{color:var(--um-amber)}
+.rp h4{margin:0 0 8px;font:700 16px/1.35 var(--um-serif);color:var(--um-ink)}
+.rp pre{margin:0;padding:12px 14px;max-height:none;overflow-x:auto;white-space:pre;overflow-wrap:normal;border:1px solid var(--um-line);background:var(--um-draft);font:400 12.5px/1.65 var(--um-mono);color:var(--um-ink)}
+#rpInstall{white-space:pre-wrap;overflow-wrap:anywhere}
+.rp pre.rp-out{border-top:0;border-left:3px solid var(--um-cobalt);background:#fff}
+.rp-foot{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 32px;padding:20px 24px 22px;border-top:1px solid var(--um-line)}.rp-foot>*{min-width:0}
+.rp-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}.rp-act .btn{min-height:40px}
+.rp-spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-self:start;margin:0;border:1px solid var(--um-ink)}.rp-spec div{padding:8px 12px 9px;min-width:0;border-bottom:1px solid var(--um-line)}.rp-spec div:nth-child(odd){border-right:1px solid var(--um-line)}.rp-spec div:nth-last-child(-n+2){border-bottom:0}.rp-spec dt{font:600 11.5px/1.5 var(--um-sans);color:var(--um-prose)}.rp-spec dd{margin:0;font:500 13.5px/1.5 var(--um-mono);color:var(--um-ink)}
+.rp-note{padding:0 24px 20px;max-width:100ch;font-size:13.5px;line-height:1.6}
+.rp{margin-top:16px}.rp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rp-desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rp-desk>div{min-width:0;padding:20px 24px 24px}
+.rp-desk>div:first-child>pre+h4,.rp-desk .rp-out+h4{margin-top:18px}
+.rp-desk>.rp-side{display:grid;place-items:center;padding:28px 24px;background:linear-gradient(160deg,var(--um-plate-a),var(--um-plate-b));box-shadow:inset 0 0 0 1px #071A36,inset 0 0 0 6px var(--um-plate-a),inset 0 0 0 7px var(--um-plate-line)}
+.rp-slip{width:min(430px,100%);padding:20px 22px 20px;background:#fff;color:var(--um-prose)}.rp-slip h4{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;margin:0;padding-bottom:9px;border-bottom:3px double var(--um-ink);font-size:19px}.rp-slip h4 span{font:500 12px/1.5 var(--um-mono);color:var(--um-prose)}
+.rp-chain{list-style:none;margin:14px 0 0;padding:0}.rp-chain li{position:relative;padding:0 0 11px 24px;font:500 12.5px/1.5 var(--um-mono);color:var(--um-ink)}.rp-chain li::before{content:"";position:absolute;left:0;top:5px;width:9px;height:9px;border:1px solid var(--um-cobalt);background:#fff;z-index:1}.rp-chain li::after{content:"";position:absolute;left:5px;top:10px;bottom:-6px;border-left:1px solid var(--um-cobalt)}.rp-chain li:last-child{padding-bottom:0}.rp-chain li:last-child::after{display:none}.rp-chain li.k::before{background:var(--um-cobalt)}.rp-chain em{display:block;font:500 12px/1.4 var(--um-sans);font-style:normal;color:var(--um-prose)}
+.rp-cmp{width:100%;margin-top:16px;border-collapse:collapse;font-size:13.5px;line-height:1.45}.rp-cmp th,.rp-cmp td{padding:6px 6px 6px 0;border-top:1px solid var(--um-line);text-align:left;font-weight:400}.rp-cmp thead th{border-top:1px solid var(--um-ink);font:600 12px/1.4 var(--um-sans);color:var(--um-ink)}.rp-cmp td{font:600 12.5px/1.5 var(--um-mono);color:var(--um-emerald)}.rp-cmp td.x{color:var(--um-crimson)}.rp-cmp tr:last-child>*{border-top-color:var(--um-ink);font-weight:700;color:var(--um-ink)}.rp-cmp tr:last-child td{color:var(--um-emerald)}.rp-cmp tr:last-child td.x{color:var(--um-crimson)}
+@media(max-width:1080px){.rp-desk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.rp-desk>div{padding:18px 16px 20px}.rp-desk>.rp-side{padding:22px 16px}.rp-slip{padding:16px}}
+@media(max-width:760px){.rp-head,.rp-foot{padding-left:16px;padding-right:16px}.rp-note{padding-left:16px;padding-right:16px}.rp-foot{grid-template-columns:minmax(0,1fr)}.rp-head>div{flex-basis:100%}.rp-status{margin-top:0}.rp-act .btn{flex:1 1 auto}}
 </style>
 </head>
 <body>
@@ -783,6 +807,57 @@ G = 2   ·   assert G^Q ≡ 1 (mod P) ∧ G² ≢ 1 (mod P)</pre>
     <div class="sdkpanel" id="sdkRs"><pre id="sdkRsCode"></pre><div class="btnrow"><button class="btn btn-cy btn-sm" data-copy="sdkRsCode">COPY</button></div></div>
     <div class="sdkpanel" id="sdkPy"><pre id="sdkPyCode"></pre><div class="btnrow"><button class="btn btn-cy btn-sm" data-copy="sdkPyCode">COPY</button></div></div>
   </div>
+
+  <div class="rp" id="r-receipts">
+<div class="rp-head"><div><h3>Issue a receipt in R, verify it offline</h3><p>The <code>aperx</code> package records routing decisions in a signed ledger. Each receipt is a JSON document that carries the claim, its signature and an RFC 6962 inclusion proof. With a root and a key you trust, anyone can check it without a network or the ledger.</p></div><ul class="rp-status" aria-label="Release status"><li>Pre-release</li><li>Not on CRAN</li><li>Not independently audited</li></ul></div>
+<div class="rp-desk">
+<div><h4>Record five decisions and export one receipt</h4>
+<pre id="rpIssue" tabindex="0" role="group" aria-label="R code that issues a receipt">library(aperx)
+
+id &lt;- aperx_keygen("classical")
+ledger &lt;- AperxLedger$new(c("data", "router", "tier_standard"), 1:3)
+for (n in 1:5) {
+  ledger$commit_claim(list(request = n, tier = "STANDARD"),
+                      "router", "tier_standard", id)
+}
+root &lt;- ledger$root_hash()
+receipt &lt;- aperx_export_receipt(ledger$issue_receipt(2L))</pre>
+<h4>Verify against a root and key you already trust</h4>
+<pre id="rpVerify" tabindex="0" role="group" aria-label="R code that verifies the receipt">r &lt;- aperx_import_receipt(receipt)
+aperx_verify_receipt(r, root, trusted_ec_pk = id$ec_pk_pem)$valid</pre>
+<pre class="rp-out">[1] TRUE</pre>
+<h4>Change one field and verify again</h4>
+<pre id="rpTamper" tabindex="0" role="group" aria-label="R code that edits the claim and verifies again">r$claim$tier &lt;- "NANO"
+aperx_verify_receipt(r, root, trusted_ec_pk = id$ec_pk_pem)$valid</pre>
+<pre class="rp-out">[1] FALSE</pre>
+<div class="rp-act"><button class="btn" type="button" data-copy="rpAll">Copy full example</button></div><pre id="rpAll" hidden>library(aperx)
+
+id &lt;- aperx_keygen("classical")
+ledger &lt;- AperxLedger$new(c("data", "router", "tier_standard"), 1:3)
+for (n in 1:5) {
+  ledger$commit_claim(list(request = n, tier = "STANDARD"),
+                      "router", "tier_standard", id)
+}
+root &lt;- ledger$root_hash()
+receipt &lt;- aperx_export_receipt(ledger$issue_receipt(2L))
+
+r &lt;- aperx_import_receipt(receipt)
+aperx_verify_receipt(r, root, trusted_ec_pk = id$ec_pk_pem)$valid
+
+r$claim$tier &lt;- "NANO"
+aperx_verify_receipt(r, root, trusted_ec_pk = id$ec_pk_pem)$valid</pre></div>
+<div class="rp-side"><div class="rp-slip"><h4>Inclusion receipt <span>UM-RECEIPT-1</span></h4>
+<ol class="rp-chain"><li class="k"><em>Claim 2 of a 5 claim tree</em>request 3, tier STANDARD</li><li class="k"><em>Leaf hash</em>6d972a23<span aria-hidden="true"> … </span><span class="rp-sr"> to </span>411cdab0</li><li><em>Audit path, joined on the right</em>59c49158<span aria-hidden="true"> … </span><span class="rp-sr"> to </span>009d4f69</li><li><em>Audit path, joined on the left</em>66b23706<span aria-hidden="true"> … </span><span class="rp-sr"> to </span>825ac26b</li><li><em>Audit path, joined on the right</em>f3e56d03<span aria-hidden="true"> … </span><span class="rp-sr"> to </span>2f91c422</li><li class="k"><em>Merkle root</em>e1353471<span aria-hidden="true"> … </span><span class="rp-sr"> to </span>8b802d2a</li></ol>
+<table class="rp-cmp"><thead><tr><th scope="col">Check</th><th scope="col">As issued</th><th scope="col">Tier edited</th></tr></thead><tbody><tr><th scope="row">Claim matches leaf</th><td>TRUE</td><td class=x>FALSE</td></tr><tr><th scope="row">Path reaches root</th><td>TRUE</td><td>TRUE</td></tr><tr><th scope="row">Signature verifies</th><td>TRUE</td><td class=x>FALSE</td></tr><tr><th scope="row">Receipt valid</th><td>TRUE</td><td class=x>FALSE</td></tr></tbody></table></div></div>
+</div>
+<div class="rp-foot">
+<div><h4>Install from GitHub</h4>
+<pre id="rpInstall" tabindex="0" role="group" aria-label="Install command">remotes::install_github("UltraMassive-ML/aperx-r", subdir = "aperx")</pre>
+<div class="rp-act"><a class="btn btn-pri" href="https://github.com/UltraMassive-ML/aperx-r" target="_blank" rel="noopener noreferrer">View source on GitHub</a><button class="btn" type="button" data-copy="rpInstall">Copy command</button></div></div>
+<dl class="rp-spec"><div><dt>Version</dt><dd>0.1.0</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>R</dt><dd>4.3 or later</dd></div><div><dt>Status</dt><dd>Pre-release</dd></div></dl>
+</div>
+<p class="rp-note">The hashes come from running this example with <code>aperx</code> 0.1.0. Claims are numbered from zero. The same five claims give the same root on your machine; the key and signature will differ. This sample signs with ECDSA P-256. The optional <code>aperxpq</code> package, written in Rust, adds ML-DSA-65 and SLH-DSA-SHA2-128s signatures. Neither package is a FIPS 140 validated module, and neither is the engine behind this page.</p>
+</div>
 </section>
 
 <section id="white-paper">
