@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; font-src 'none'; form-action 'none'; base-uri 'none'; worker-src blob:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; connect-src 'none'; font-src 'none'; form-action 'none'; base-uri 'none'; worker-src blob:">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A2246'/%3E%3Cpath d='M16 4 27 10V22L16 28 5 22V10Z' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://aperx.ultramassiveml.io/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -311,6 +311,18 @@ section.famp{margin:72px calc(-1*var(--pad)) 0}.colophon{display:grid;grid-templ
 .rac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--um-ink);background:#fff}.rac-a{min-width:0;padding:18px 22px 20px;border-bottom:1px solid var(--um-line)}.rac-a:nth-child(odd){border-right:1px solid var(--um-line)}.rac-a:nth-last-child(-n+2){border-bottom:0}.rac-a h3{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--um-ink);font:700 17px/1.3 var(--um-serif);color:var(--um-ink);letter-spacing:0}.rac-a h3 i{font:500 11.5px/1 var(--um-mono);font-style:normal;color:var(--um-cobalt)}.rac-a p{margin:0;max-width:68ch;font:400 15px/1.6 var(--um-sans);color:var(--um-prose)}.rac-st{display:grid;gap:6px;margin:12px 0 0;padding:0;list-style:none;font:400 14px/1.5 var(--um-sans);color:var(--um-prose)}.rac-s{display:inline-block;min-width:78px;margin-right:6px;padding:1px 6px;border:1px solid currentColor;font:600 10.5px/1.5 var(--um-mono);letter-spacing:.04em;text-transform:uppercase;text-align:center}.rac-s.in{color:var(--um-cobalt)}.rac-s.pr{color:var(--um-amber)}.rac-s.rd{color:var(--um-prose)}.rac-n{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:14px 0 0;font:400 13.5px/1.55 var(--um-sans);color:var(--um-prose)}
 @media(max-width:899px){.rac{grid-template-columns:minmax(0,1fr)}.rac-a:nth-child(odd){border-right:0}.rac-a:nth-last-child(2){border-bottom:1px solid var(--um-line)}}
 </style>
+<style>
+.ivid{max-width:1120px;margin:36px auto 8px;padding:0}
+.ivid-frame{border:1px solid var(--um-ink);background:#050B18;aspect-ratio:16/9;overflow:hidden}
+.ivid-frame video{display:block;width:100%;height:100%;background:#050B18}
+.ivid figcaption{padding:12px 2px 0}
+.ivid figcaption>b{display:block;font:700 17px/1.3 var(--um-serif);color:var(--um-ink)}
+.ivid figcaption>span{display:block;max-width:76ch;font:400 14.5px/1.55 var(--um-sans);color:var(--um-prose)}
+.ivid details{margin-top:8px;max-width:76ch;font:400 14px/1.6 var(--um-sans);color:var(--um-prose)}
+.ivid summary{cursor:pointer;font:600 12.5px/1.4 var(--um-mono);color:var(--um-cobalt);letter-spacing:.03em}
+.ivid summary:focus-visible{outline:2px solid var(--um-cobalt);outline-offset:2px}
+.ivid details p{margin:6px 0 0}
+</style>
 </head>
 <body>
 <div class="fam" role="navigation" aria-label="UltraMassive sites"><span class="fam-m"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
@@ -494,6 +506,11 @@ section.famp{margin:72px calc(-1*var(--pad)) 0}.colophon{display:grid;grid-templ
     <div id="alifeBody"></div>
   </div>
   </div>
+<figure class="ivid" id="intro-film" aria-labelledby="ividTitle">
+<div class="ivid-frame"><video controls preload="none" playsinline poster="media/aperx-intro-poster.jpg" aria-label="AperX, in brief, narrated intro film"><source src="media/aperx-intro.mp4" type="video/mp4"></video></div>
+<figcaption><b id="ividTitle">AperX, in brief</b><span>How the Epistemic Hyperledger commits every claim, lets anyone challenge it, and keeps a signed record an auditor can replay. About 85 seconds. The narration is an AI voice, and the captions are part of the picture.</span>
+<details><summary>Transcript</summary><p>A claim without provenance is an opinion. A proof without commitment is a rumor. A decision without attestation is a guess. AperX, the Epistemic Hyperledger, is the record of the UltraMassive Ecosystem. It keeps every claim, and lets anyone challenge it. Each claim is canonicalized, hashed and signed, then committed to an append-only RFC 6962 Merkle tree. Every record carries an inclusion proof that anyone can recompute. Anyone can file a fraud proof. The court recomputes the hash, the inclusion proof and both signatures. Verdicts are computed, never asserted. Rulings move challenger and signer bonds, and every claim walks one fixed twelve-stage pipeline. Execution is committed too: prompt, provenance, blind compute, a folded proof, and a post-quantum Merkle seal. For autonomous agents, decisions, approvals and revocations become signed, hash-chained entries that an auditor can replay to prove nothing was dropped or rewritten. The design is set out in white paper APX-WP-001, and the page checks itself with 28 self-tests and no external requests. AperX. The ledger is the truth, or it doesn't ship.</p></details></figcaption>
+</figure>
 </section>
 
 <section id="settlement">
